@@ -8,40 +8,40 @@ Responde con tus propias palabras.
 
 1. ¿Qué es una función en JavaScript?
 
-Respuesta:
+Respuesta: Es un bloque de código diseñado para realizar una tarea específica que podemos guardar y usar las veces que sea necesario
 
 2. ¿Para qué sirve organizar instrucciones dentro de una función?
 
-Respuesta:
+Respuesta: Sirve para evitar repetir código, mantenerlo organizado y poder reutilizar la misma lógica con diferentes datos.
 
 3. ¿Qué significa entrada en una función?
 
-Respuesta:
+Respuesta: Son los datos o parámetros que la función recibe para poder trabajar y procesar una respuesta.
 
 4. ¿Qué significa proceso en una función?
 
-Respuesta:
+Respuesta: Es el conjunto de instrucciones (como los if y else) que transforman los datos de entrada para obtener un resultado. 
 
 5. ¿Qué significa salida en una función?
-
-Respuesta:
+ 
+ Respuesta: Es el resultado final que la función entrega después de realizar sus instrucciones.
 
 6. ¿Qué hace return en una función?
 
-Respuesta:
+Respuesta: Finaliza la función y devuelve el valor procesado hacia la parte del programa que la llamó.
 
 7. ¿Qué hace el comando npm init -y?
 
-Respuesta:
+Respuesta: Inicializa un proyecto de Node.js de forma rápida, aceptando todas las configuraciones por defecto automáticamente.
 
 8. ¿Qué archivo se crea al ejecutar npm init -y?
 
-Respuesta:
+Respuesta: package.json.
 
 9. ¿Por qué una función puede ayudar a repetir una decisión sin escribir todo de nuevo?
 
-Respuesta:
+Respuesta: Porque la lógica ya está escrita dentro de la función; solo necesitamos "llamarla" con nuevos valores para obtener una nueva decisión instantáneamente. 
 
 10. ¿Cómo se relaciona una función con un proceso comunitario claro?
 
-Respuesta:
+Respuesta: e relaciona en que ambos establecen pasos fijos y reglas compartidas que se aplican a todos por igual, garantizando que los resultados sean justos y consistentes.
